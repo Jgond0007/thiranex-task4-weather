@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Dashboard — Jyotiraditya Gond</title>
+<meta name="description" content="A real-time weather dashboard fetching live data from the Open-Meteo REST API.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<header>
+  <div class="wrap">
+    <span class="eyebrow">// live weather</span>
+    <h1>Weather Dashboard</h1>
+  </div>
+</header>
+
+<main id="main-content">
+  <div class="wrap">
+
+    <form id="search-form" class="search-form">
+      <label for="city-input" class="visually-hidden">City name</label>
+      <input type="text" id="city-input" placeholder="Search a city (e.g. Lucknow, Tokyo, Berlin)" autocomplete="off" required>
+      <button type="submit" class="btn btn--primary" id="search-btn">Search</button>
+    </form>
+
+    <p id="status-msg" class="status-msg" role="status" aria-live="polite"></p>
+
+    <section id="result-panel" class="result-panel" hidden aria-labelledby="result-city"></section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Jyotiraditya Gond</span>
+    <span>Data via Open-Meteo (open-meteo.com)</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
